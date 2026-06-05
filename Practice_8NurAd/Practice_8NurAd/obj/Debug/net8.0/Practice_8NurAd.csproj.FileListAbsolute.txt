@@ -1,0 +1,14 @@
+C:\Users\KZN\Desktop\OAiP\Prt\Practice_8\Practice_8NurAd\Practice_8NurAd\bin\Debug\net8.0\Practice_8NurAd.exe
+C:\Users\KZN\Desktop\OAiP\Prt\Practice_8\Practice_8NurAd\Practice_8NurAd\bin\Debug\net8.0\Practice_8NurAd.deps.json
+C:\Users\KZN\Desktop\OAiP\Prt\Practice_8\Practice_8NurAd\Practice_8NurAd\bin\Debug\net8.0\Practice_8NurAd.runtimeconfig.json
+C:\Users\KZN\Desktop\OAiP\Prt\Practice_8\Practice_8NurAd\Practice_8NurAd\bin\Debug\net8.0\Practice_8NurAd.dll
+C:\Users\KZN\Desktop\OAiP\Prt\Practice_8\Practice_8NurAd\Practice_8NurAd\bin\Debug\net8.0\Practice_8NurAd.pdb
+C:\Users\KZN\Desktop\OAiP\Prt\Practice_8\Practice_8NurAd\Practice_8NurAd\obj\Debug\net8.0\Practice_8NurAd.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KZN\Desktop\OAiP\Prt\Practice_8\Practice_8NurAd\Practice_8NurAd\obj\Debug\net8.0\Practice_8NurAd.AssemblyInfoInputs.cache
+C:\Users\KZN\Desktop\OAiP\Prt\Practice_8\Practice_8NurAd\Practice_8NurAd\obj\Debug\net8.0\Practice_8NurAd.AssemblyInfo.cs
+C:\Users\KZN\Desktop\OAiP\Prt\Practice_8\Practice_8NurAd\Practice_8NurAd\obj\Debug\net8.0\Practice_8NurAd.csproj.CoreCompileInputs.cache
+C:\Users\KZN\Desktop\OAiP\Prt\Practice_8\Practice_8NurAd\Practice_8NurAd\obj\Debug\net8.0\Practice_8NurAd.dll
+C:\Users\KZN\Desktop\OAiP\Prt\Practice_8\Practice_8NurAd\Practice_8NurAd\obj\Debug\net8.0\refint\Practice_8NurAd.dll
+C:\Users\KZN\Desktop\OAiP\Prt\Practice_8\Practice_8NurAd\Practice_8NurAd\obj\Debug\net8.0\Practice_8NurAd.pdb
+C:\Users\KZN\Desktop\OAiP\Prt\Practice_8\Practice_8NurAd\Practice_8NurAd\obj\Debug\net8.0\Practice_8NurAd.genruntimeconfig.cache
+C:\Users\KZN\Desktop\OAiP\Prt\Practice_8\Practice_8NurAd\Practice_8NurAd\obj\Debug\net8.0\ref\Practice_8NurAd.dll
